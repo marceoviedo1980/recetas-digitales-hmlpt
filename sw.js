@@ -1,6 +1,6 @@
 // ===== VERSION DE LA APP: es el UNICO numero que se cambia al publicar cambios en los archivos de la app =====
 // (no hace falta cambiarlo cuando solo cambian los datos de FarmaCheck o de cartera-servicios)
-const VERSION = "2026-12-20-01";
+const VERSION = "2026-12-20-02";
 // ===========================================================================================================
 
 // Prefijo propio: al actualizar solo se borran las cachés de ESTA app.
